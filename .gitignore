@@ -1,0 +1,12 @@
+# 수집 결과 데이터 (코드만 업로드)
+*.xlsx
+*.xls
+*.csv
+
+# Excel 임시 잠금 파일
+~$*
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
